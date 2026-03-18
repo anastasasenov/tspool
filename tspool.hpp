@@ -1,8 +1,5 @@
 #pragma once
 
-#include <mutex>
-#include <thread>
-#pragma once
 /*
  * MIT License
  * 
@@ -27,6 +24,8 @@
  * SOFTWARE.
  */
 
+#include <mutex>
+#include <thread>
 #include <vector>
 #include <memory>
 #include <atomic>
